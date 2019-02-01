@@ -8,4 +8,4 @@ Meetings take place three times a week. If you want to participate simply [join 
   2. I found that most of the tslint-rules don't really work.
   
     But now more and more people contribute and it hurts my solve to not approve a PR because of formatting issues. I would like discuss what we wanna do about it. Can we simply use eslint? Do we have a tslint pro on the team? :) 
-
+- Migrating to SFC
