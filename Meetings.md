@@ -2,6 +2,12 @@
 Meetings take place three times a week. If you want to participate simply [join our Slack channel](https://join.slack.com/t/ui-fundamentals/shared_invite/enQtNTIzOTU0Mzc2NTc5LThlOTYxOGE3NGIzZDY3MGYyNjRiYWFlM2U0OGFjMGQ5YTA1MWU0ZjRjOTZmMGIzYWU1MmMyNzNjMjJhNzZhYzY). You will find up to date information (date, how to join the meetings) there.
 
 ## Agenda for the Next Meeting
+**IE Compatibility Issues**
+- `Symbol()`
+- Template Strings
+
+**Why Babel?**
+- Can't we just just typescript only?
 
 ## 1st. February Minutes 
 **Portals**
