@@ -1,3 +1,19 @@
+Currently we are migrating to *single file components* - due to multiple reasons:
+
+- We want to reduce Fundamental Vue's dependencies (no more class components, no more property descriptors)
+- We want to benefit from Vue's template compiler (`v-model`, `.sync`, …)
+- We want Hot Module Replacement back
+
+There are a few side goals that are not less important:
+
+- Reduce the number of needed polyfills (`Symbol`, `Array.includes`, …).
+- Remove the inline documentation from the production build (bundle size reduction).
+- Make use of feature we could not use before (`v-model`, …) and further reduce the code size.
+
+We are all working on the same branch. You can see the diff by going to [PR #137](https://github.com/SAP/fundamental-vue/pull/137) 
+
+## Tasks
+
 | Component/ Task| Description | Status | Assignee | Comments |
 | ---- | ------ | -------- | ----- | ---- |
 |Shell/ShellBar|| | | |
