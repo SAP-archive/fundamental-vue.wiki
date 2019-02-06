@@ -17,9 +17,9 @@ We are all working on the same branch. You can see the diff by going to [PR #137
 | Component/ Task| Description | Status | Assignee | Comments |
 | ---- | ------ | -------- | ----- | ---- |
 |Shell/ShellBar|| | | |
-|Layout/App|| | | |
+|Layout/App| | in progress | 🙉  Chris | |
 |Tree|not yet done - commented out| in process |Ramona | |
-|TimePicker|migrated but broken| done | Chris | |
+|TimePicker|migrated but broken| done | 🙉  Chris | |
 |Most Unit tests|highest prio: remove any usage of TSX| | | |
 |Remove all usages of Symbol(…)| | | |
 |Array.includes removal| | | |
