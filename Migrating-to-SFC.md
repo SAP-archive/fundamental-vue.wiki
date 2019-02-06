@@ -25,7 +25,7 @@ We are all working on the same branch. You can see the diff by going to [PR #137
 |Array.includes removal| | | |
 |Update New Component Guide|||||
 |Tests for _Baseline.json|||||
-|ClickAwayContainer component|||||
+|ClickAwayContainer component|| done |||
 |Actually Remove Dependencies, deactivate JSX/TSX, remove typings |||||
 |Check Webpack Report for production build|||||
 
