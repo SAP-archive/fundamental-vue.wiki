@@ -19,6 +19,8 @@ Meetings take place three times a week. If you want to participate simply [join 
 
 [Current State](https://github.com/SAP/fundamental-vue/wiki/Migrating-to-SFC)
 
+**Vue 2.6**
+
 ## 1st. February Minutes 
 **Portals**
 Support the concept of *Portals*: We have some components that render content that must always be on top of everything else (Popover, ContextMenu, …). At the moment this does not always work because the displayed content is nested inside the generated HTML. A workaround is to render it in the `<body>`-element which is currently not supported by Fundamental and Fundamental Vue. However there are ways.
