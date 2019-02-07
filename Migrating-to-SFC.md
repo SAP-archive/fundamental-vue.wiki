@@ -22,7 +22,7 @@ We are all working on the same branch. You can see the diff by going to [PR #137
 |TimePicker|migrated but broken| done | 🙉  Chris | |
 |**Make Unit tests Great Again**|-|-|-|-|
 || Tests from A-D| in progress | | |
-|| Tests for F  |  | | |
+|| Tests for F  | in progress | | |
 || Tests from I-M | | | |
 || Tests from M-S | | | |
 || Tests from T-Z | | | |
