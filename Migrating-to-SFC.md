@@ -15,7 +15,7 @@ We are all working on the same branch. You can see the diff by going to [PR #137
 ## Tasks
 
 | Component/ Task| Description | Status | Assignee | Comments |
-| ---- | ------ | -------- | ----- | ---- |
+| ---- | --------- | -------- | ----- | ---- |
 |Shell/ShellBar|| done | 🙉 Chris | |
 |Layout/App| | done | 🙉  Chris | |
 |Tree|not yet done - commented out| in process |Ramona | |
