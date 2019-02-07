@@ -31,4 +31,6 @@ We are all working on the same branch. You can see the diff by going to [PR #137
 |Remove dead code|||||
 |Make Documentation nice again - the code is terrible atm|||||
 |ValueToken.vue now needs another prop: the actual type not only the value |||||
+|Update Component Documentation to include changes made PRs merged while the migration was/is ongoing|||| [@update changes](https://github.com/SAP/fundamental-vue/pull/138/files) |
+
 
