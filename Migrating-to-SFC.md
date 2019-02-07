@@ -28,5 +28,7 @@ We are all working on the same branch. You can see the diff by going to [PR #137
 |ClickAwayContainer component|| done |||
 |Actually Remove Dependencies, deactivate JSX/TSX, remove typings |||||
 |Check Webpack Report for production build|||||
+|Remove dead code|||||
+|Make Documentation nice again - the code is terrible atm|||||
 
 
