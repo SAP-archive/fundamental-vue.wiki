@@ -20,7 +20,12 @@ We are all working on the same branch. You can see the diff by going to [PR #137
 |Layout/App| | done | 🙉  Chris | |
 |Tree|not yet done - commented out| in process |Ramona | |
 |TimePicker|migrated but broken| done | 🙉  Chris | |
-|Most Unit tests|highest prio: remove any usage of TSX| ? | Kill? | |
+|**Make Unit tests Great Again**|-|-|-|-|
+|| Tests from A-D| | | |
+|| Tests for F  |  | | |
+|| Tests from I-M | | | |
+|| Tests from M-S | | | |
+|| Tests from T-Z | | | |
 |Remove all usages of Symbol(…)| | | |
 |Array.includes removal| | | |
 |Update New Component Guide|||||
