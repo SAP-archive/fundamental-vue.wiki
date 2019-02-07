@@ -30,5 +30,5 @@ We are all working on the same branch. You can see the diff by going to [PR #137
 |Check Webpack Report for production build|||||
 |Remove dead code|||||
 |Make Documentation nice again - the code is terrible atm|||||
-
+|ValueToken.vue now needs another prop: the actual type not only the value |||||
 
