@@ -21,17 +21,17 @@ We are all working on the same branch. You can see the diff by going to [PR #137
 |Tree|not yet done - commented out| in process |Ramona | |
 |TimePicker|migrated but broken| done | 🙉  Chris | |
 |**Make Unit tests Great Again**|-|-|-|-|
-|| Tests from A-D| in progress | | |
-|| Tests for F  | in progress | | |
-|| Tests from I-M | | | |
-|| Tests from M-S | | | |
-|| Tests from T-Z | | | |
-|Remove all usages of Symbol(…)| | | |
+|| Tests from A-D| done | | |
+|| Tests for F  | done | | |
+|| Tests from I-M | done | | |
+|| Tests from M-S | done | | |
+|| Tests from T-Z | done | | |
+|Remove all usages of Symbol(…)| in progress | | |
 |Array.includes removal| | |Deeps🍕|
 |Update New Component Guide|||||
 |Tests for _Baseline.json|||||
 |ClickAwayContainer component|| done |||
-|Actually Remove Dependencies, deactivate JSX/TSX, remove typings |||||
+|Actually Remove Dependencies, deactivate JSX/TSX, remove typings | done ||||
 |Check Webpack Report for production build|||||
 |Remove dead code|||||
 |Make Documentation nice again - the code is terrible atm|||||
