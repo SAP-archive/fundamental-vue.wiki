@@ -27,7 +27,7 @@ We are all working on the same branch. You can see the diff by going to [PR #137
 || Tests from M-S | done | | |
 || Tests from T-Z | done | | |
 |Remove all usages of Symbol(…)| in progress | | |
-|Array.includes removal| | |Deeps🍕|
+|Array.includes removal| |Done |Deeps🍕|
 |Update New Component Guide|||||
 |Tests for _Baseline.json|||||
 |ClickAwayContainer component|| done |||
