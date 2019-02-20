@@ -1,25 +1,15 @@
 ## When and Where?
-Meetings take place three times a week. If you want to participate simply [join our Slack channel](https://join.slack.com/t/ui-fundamentals/shared_invite/enQtNTIzOTU0Mzc2NTc5LThlOTYxOGE3NGIzZDY3MGYyNjRiYWFlM2U0OGFjMGQ5YTA1MWU0ZjRjOTZmMGIzYWU1MmMyNzNjMjJhNzZhYzY). You will find up to date information (date, how to join the meetings) there.
+
+Each Monday we have a meeting at 3 PM (CET). If you want to participate you can:
+
+- [Join our Slack channel](https://join.slack.com/t/ui-fundamentals/shared_invite/enQtNTIzOTU0Mzc2NTc5LThlOTYxOGE3NGIzZDY3MGYyNjRiYWFlM2U0OGFjMGQ5YTA1MWU0ZjRjOTZmMGIzYWU1MmMyNzNjMjJhNzZhYzY)
+- [Join the meeting](https://us04web.zoom.us/j/788648613)
+- [Import the meeting schedule](https://us04web.zoom.us/meeting/788648613/ics?icsToken=a4fb9f3087c9416b8ec3fb03a058c0501993721b32dc816adcdfc016afa2da21)
 
 ## Agenda for the Next Meeting
-**Adjust Schedule**
 
-- Reduce #of Meetings?
+*intentionally left blank*
 
-**IE Compatibility Issues**
-
-- `Symbol()`
-- Template Strings
-
-**Why Babel?**
-
-- Can't we just just typescript only?
-
-**Single File Component Migration**
-
-[Current State](https://github.com/SAP/fundamental-vue/wiki/Migrating-to-SFC)
-
-**Vue 2.6**
 
 ## 1st. February Minutes 
 **Portals**
