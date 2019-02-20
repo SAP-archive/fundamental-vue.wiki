@@ -38,7 +38,6 @@
 | Time | | | | 
 | TimePicker | | | |
 | Token ||||
-
 | Tree | | | | 
 
 > Status values are `<blank>`, **Dev**, **PR** and **DONE**.
