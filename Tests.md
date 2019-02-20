@@ -1,0 +1,45 @@
+
+| Component | Status | Assignee | Notes |
+| ---- | ------ | -------- | ----- | 
+| ActionBar | |  | | 
+| Alert | ✅| | | 
+| Breadcrumb | | |  | 
+| Button |✅ | | | 
+| Calendar |✅|  | | 
+| ComboBoxInput |✅ | | | 
+| Counter | | | | 
+| DatePicker | | | | 
+| Dropdown | | | | 
+| Forms | ✅| | | 
+| Icon | | | | 
+| Identifier | | | | 
+| InlineHelp | | | | 
+| Label | | | | 
+| InputGroup | | | | 
+| Image | | | | 
+| Link | | | | 
+| ListGroup | | | | 
+| LocalizationEditor | | | | 
+| Menu | ✅| | | 
+| Modal | | | | 
+| MultiInput | | | |
+| Pagination | ✅| | | 
+| Panel | |  | | 
+| Popover |✅ |  | | 
+| SearchInput | | | | 
+| ShellBar | | | | 
+| SideNavigation | | | | 
+| Spinner| | | | 
+| Status | | | | 
+| Table |✅ | | |
+| Tabs | ✅| | |
+| Tile | | | | 
+| TileGrid | | | | 
+| Time | | | | 
+| TimePicker | | | |
+| Token ||||
+
+| Tree | | | | 
+
+> Status values are `<blank>`, **Dev**, **PR** and **DONE**.
+✅ -> already done
