@@ -8,7 +8,7 @@ Each Monday we have a meeting at 3 PM (CET). If you want to participate you can:
 
 ## Agenda for the Next Meeting
 
-* More tests: We would like to have more tests. @Ramina [made a nice table](https://github.com/SAP/fundamental-vue/wiki/Tests) showing where we are and what is missing. Let's talk about this and see how everyone feels about it. (@Ramona)
+* More tests: We would like to have more tests. @Ramona [made a nice table](https://github.com/SAP/fundamental-vue/wiki/Tests) showing where we are and what is missing. Let's talk about this and see how everyone feels about it. (@Ramona)
 * Automatic Releases: A quick intro (@Chris)
 * Q/A + Code Review Sessions with [Chris Fritz](https://vuejs.org/v2/guide/team.html) (@Chris)
   - Next Session
