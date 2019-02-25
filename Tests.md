@@ -3,6 +3,7 @@
 | ---- | ------ | -------- | ----- | 
 | ActionBar | |  | | 
 | Alert | ✅| | | 
+| Badge | Dev|🐳 Ramona |  | 
 | Breadcrumb | | |  | 
 | Button |✅ | | | 
 | Calendar |✅|  | | 
