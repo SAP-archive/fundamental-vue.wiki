@@ -8,7 +8,16 @@ Each Monday we have a meeting at 3 PM (CET). If you want to participate you can:
 
 ## Agenda for the Next Meeting
 
-*intentionally left blank*
+* More tests: We would like to have more tests. @Ramina [made a nice table](https://github.com/SAP/fundamental-vue/wiki/Tests) showing where we are and what is missing. Let's talk about this and see how everyone feels about it. (@Ramona)
+* Automatic Releases: A quick intro (@Chris)
+* Q/A + Code Review Sessions with [Chris Fritz](https://vuejs.org/v2/guide/team.html) (@Chris)
+  - Next Session
+  - Organization: What do we want to discuss there? Where do we want to collect topics? Which format?
+* Learnings from Q/A Session with Chris F.: (detailed writeup required)
+  - Our input components can be improved
+  - Provide/Inject usage can be simplified by having more specialized components. For example having a `FdButtonGroupButton` component that can only be used inside an `FdButtonGroup`.
+  - `VNode`s are readonly. We have to find out places where we are modifying VNodes.
+* [Thorstens Talk](https://github.com/LinusBorg/talks/tree/master/2019-02-15%20Vue.js%20Amsterdam) should be considered and possibly adopted
 
 
 ## 1st. February Minutes 
