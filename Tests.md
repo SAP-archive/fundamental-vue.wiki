@@ -18,7 +18,7 @@
 | Label | | | | 
 | InputGroup | | | | 
 | Image | | | | 
-| Link | | :monkey_face: Chris | | 
+| Link | ✅ | :monkey_face: Chris | | 
 | ListGroup | | | | 
 | LocalizationEditor | | | | 
 | Menu | ✅| | | 
@@ -29,7 +29,7 @@
 | Popover |✅ |  | | 
 | SearchInput | | | | 
 | ShellBar | | | | 
-| SideNavigation | | | | 
+| SideNavigation | | :monkey_face: Chris  | | 
 | Spinner| | | | 
 | Status | | | | 
 | Table |✅ | | |
