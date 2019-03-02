@@ -18,7 +18,7 @@
 | Label | | | | 
 | InputGroup | | | | 
 | Image | | | | 
-| Link | | | | 
+| Link | | :monkey_face: Chris | | 
 | ListGroup | | | | 
 | LocalizationEditor | | | | 
 | Menu | ✅| | | 
