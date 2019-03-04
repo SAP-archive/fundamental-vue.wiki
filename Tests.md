@@ -3,12 +3,12 @@
 | ---- | ------ | -------- | ----- | 
 | ActionBar | |  | | 
 | Alert | ✅| | | 
-| Badge | Dev|🐳 Ramona |  | 
+| Badge | PR|🐳 Ramona |  | 
 | Breadcrumb | | |  | 
 | Button |✅ | | | 
 | Calendar |✅|  | | 
 | ComboBoxInput |✅ | | | 
-| Counter | | | | 
+| Counter | Dev |🐳 Ramona | | 
 | DatePicker | | | | 
 | Dropdown | | | | 
 | Forms | ✅| | | 
