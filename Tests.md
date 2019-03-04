@@ -12,7 +12,7 @@
 | DatePicker | | | | 
 | Dropdown | | | | 
 | Forms | ✅| | | 
-| Icon | | | | 
+| Icon |Dev|🍩Deeps| | 
 | Identifier | | | | 
 | InlineHelp | | | | 
 | Label | | | | 
