@@ -12,7 +12,7 @@
 | DatePicker | | | | 
 | Dropdown | | | | 
 | Forms | ✅| | | 
-| Icon |✅|🍩Deeps| | 
+| Icon |✅| ⚡️ Deeps| | 
 | Identifier | | | | 
 | InlineHelp | | | | 
 | Label | | | | 
@@ -31,7 +31,7 @@
 | ShellBar | | | | 
 | SideNavigation | | :monkey_face: Chris  | | 
 | Spinner| | | | 
-| Status | | | | 
+| Status |DEV | ⚡️ Deeps | | 
 | Table |✅ | | |
 | Tabs | ✅| | |
 | Tile | | | | 
