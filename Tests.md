@@ -8,7 +8,7 @@
 | Button |✅ | | | 
 | Calendar |✅|  | | 
 | ComboBoxInput |✅ | | | 
-| Counter | Dev |🐳 Ramona | | 
+| Counter | PR |🐳 Ramona | | 
 | DatePicker | | | | 
 | Dropdown | | | | 
 | Forms | ✅| | | 
