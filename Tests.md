@@ -22,7 +22,7 @@
 | Dropdown | | | | 
 | Forms | ✅| | | 
 | Icon |✅| ⚡️ Deeps| | 
-| Identifier |PR|Deeps | | 
+| Identifier |PR| ⚡️ Deeps | | 
 | InlineHelp | | | | 
 | Label | DONE| Suwarno | | 
 | InputGroup | | | | 
