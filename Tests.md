@@ -1,3 +1,12 @@
+### [Tests are now tracked by using issues](https://github.com/SAP/fundamental-vue/labels/adds%20test)
+
+--- 
+:warning: :warning: :warning: Old :warning: :warning: :warning:
+---
+
+### [Tests are now tracked by using issues](https://github.com/SAP/fundamental-vue/labels/adds%20test)
+
+---
 
 | Component | Status | Assignee | Notes |
 | ---- | ------ | -------- | ----- | 
