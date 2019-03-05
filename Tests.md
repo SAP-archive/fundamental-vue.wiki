@@ -3,7 +3,7 @@
 | ---- | ------ | -------- | ----- | 
 | ActionBar | |  | | 
 | Alert | ✅| | | 
-| Badge | PR|🐳 Ramona |  | 
+| Badge | DONE|🐳 Ramona |  | 
 | Breadcrumb | | |  | 
 | Button |✅ | | | 
 | Calendar |✅|  | | 
@@ -15,9 +15,9 @@
 | Icon |✅| ⚡️ Deeps| | 
 | Identifier | | | | 
 | InlineHelp | | | | 
-| Label | | | | 
+| Label | DONE| Suwarno | | 
 | InputGroup | | | | 
-| Image | | | | 
+| Image |DONE|Suwarno | | 
 | Link | ✅ | :monkey_face: Chris | | 
 | ListGroup | | | | 
 | LocalizationEditor | | | | 
