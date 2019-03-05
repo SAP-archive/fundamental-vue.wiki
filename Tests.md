@@ -22,8 +22,8 @@
 | Dropdown | | | | 
 | Forms | ✅| | | 
 | Icon |✅| ⚡️ Deeps| | 
-| Identifier |PR| ⚡️ Deeps | | 
-| InlineHelp | | | | 
+| Identifier | | | | 
+| InlineHelp | PR | ⚡️ Deeps| | 
 | Label | DONE| Suwarno | | 
 | InputGroup | | | | 
 | Image |DONE|Suwarno | | 
