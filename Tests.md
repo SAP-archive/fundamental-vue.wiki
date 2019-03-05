@@ -31,7 +31,7 @@
 | ShellBar | | | | 
 | SideNavigation | | :monkey_face: Chris  | | 
 | Spinner| | | | 
-| Status |DEV | ⚡️ Deeps | | 
+| Status |PR| ⚡️ Deeps | | 
 | Table |✅ | | |
 | Tabs | ✅| | |
 | Tile | | | | 
