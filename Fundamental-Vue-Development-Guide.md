@@ -1,5 +1,3 @@
-# Fundamental Vue Development Guide
-
 If you want to contribute to Fundamental Vue this document is for you. This guide describes how to build, edit, test, document and debug Fundamental Vue locally. We will start from _zero_ and describe each step of the way. Feel free to skip any steps you feel are not relevant to you.
 
 ## Installing _Yarn_ (required)
