@@ -111,6 +111,30 @@ $ yarn test
 $ yarn test:watch
 ```
 
+**Debugging Tests:**
+
+It is possible to debug tests. The following instructions work by using Visual Studio Code. There may be other ways to debug tests but up to this point there was no need to debug tests in another way. If you are not using Visual Studio Code and have the need to debug tests please create an issue.
+
+1. Install the [official Jest extension for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=orta.vscode-jest).
+2. You may have to reload Visual Studio Code if you are using a version of Visual Studio Code released before February 2019.
+3. Add the following setting to your `settings.json` file:
+```json
+{
+  "jest.debugCodeLens.showWhenTestStateIn": [
+    "fail", "unknown", "pass", "skip"
+  ]
+}
+```
+This ensures that Jest's code lenses are always visible in tests.
+  
+4. [Make sure that *Auto Attach* is turned on](https://code.visualstudio.com/blogs/2018/07/12/introducing-logpoints-and-auto-attach#_autoattaching-to-node-processes).
+5. Open a terminal and cd into the `ui`-directory.
+6. Set a breakpoing in a test of interest (using Visual Studio Code) and then execute the following command:
+
+```console
+$ node --inspect-brk ./node_modules/.bin/vue-cli-service test:unit --runInBand
+```
+
 ## Production Build
 
 If you want to create a production build of _Fundamental Vue_ and the documentation simply execute:
