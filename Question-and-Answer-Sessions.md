@@ -2,6 +2,8 @@ We have regular question and answer sessions with [Chris Fritz](https://github.c
 
 ## Potential Topics for the next Session
 
+Since we have the sessions not on a daily basis it is best to pick topics that are not of immediate concern.
+
 ### A closer look at our Tests
 We are writing (unit) tests in more or less two different ways. For example, some of us prefer `mount` over `shallowMount`. Some use snap shot testing. Others don't. Personally, I do not see a problem with having this *mixed* approach but could you please tell us what you are using when and why?
 
