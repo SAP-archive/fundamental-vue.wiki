@@ -10,6 +10,9 @@ We are writing (unit) tests in more or less two different ways. For example, som
 ### Input Elements revisited
 We have nearly finished our refactoring of our input elements. Could we please look over the new code together?
 
+### Code Review of a couple of components 
+This can also give us an idea on best practices at a practical level. 
+
 ## Invites
 
 Approximately a week before the next session you will receive two invites via email:
