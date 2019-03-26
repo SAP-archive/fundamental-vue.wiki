@@ -7,11 +7,14 @@ Since we have the sessions not on a daily basis it is best to pick topics that a
 ### A closer look at our Tests
 We are writing (unit) tests in more or less two different ways. For example, some of us prefer `mount` over `shallowMount`. Some use snap shot testing. Others don't. Personally, I do not see a problem with having this *mixed* approach but could you please tell us what you are using when and why?
 
+### Our `VNode`-problem
+In our last call with Chris I asked him if it is okay to mutate `VNode`s. We do that in some places (`FdTable`, …). Chris said that it is more or less *undefined*. I had a look at our implementation and I am unsure how I can get rid of the mutations and keep the *elegant* interface. 
+
 ### Input Elements revisited
 We have nearly finished our refactoring of our input elements. Could we please look over the new code together?
 
 ### Code Review of a couple of components 
-This can also give us an idea on best practices at a practical level. 
+This can also give us an idea on best practices at a practical level.
 
 ## Invites
 
