@@ -2,13 +2,7 @@ If you want to contribute to Fundamental Vue this document is for you. This guid
 
 ## Installing _Yarn_ (required)
 
-Fundamental Vue only works with [_Yarn_](https://yarnpkg.com/en/). Trying to work on Fundamental Vue using anything else (e.g.: NPM) will fail. The reason is that Fundamental Vue consists of several projects (_documentation_ app, the _component framework_, …) and to make things easy there are several scripts in our _package.json_-file which use _Yarn_ to execute scripts defined in those sub-projects.
-
----
-
-:warning: **WARNING:** Fundamental Vue requires [_Yarn_](https://yarnpkg.com/en/) and does not work with NPM.
-
----
+Fundamental Vue uses [_Yarn_](https://yarnpkg.com/en/).
 
 You should follow the **[official Yarn installation instructions](https://yarnpkg.com/en/docs/install)** in order to install Yarn.
 
@@ -20,62 +14,31 @@ Clone the _Fundamental Vue_ repository:
 $ git clone git@github.com:SAP/fundamental-vue.git
 ```
 
-## Bootstrapping
-
-Bootstrapping _Fundamental Vue_ is required in the following situations:
-
-- After cloning the repository.
-- Every time the dependencies of any _Fundamental Vue_ project changes.
-
-Bootstrapping never hurts. So if in doubt, just bootstrap the project.
+## Installing Dependencies
 
 ```shell
 $ cd fundamental-vue
-$ yarn bootstrap
+$ yarn install
 ```
 
-Bootstrapping _Fundamental Vue_ simply installs all the required dependencies of each sub-project.
-
 ## Project Structure
-
-_Fundamental Vue_ consists of several sub-projects. After bootstrapping _Fundamental Vue_ the root directory should look something like this:
 
 ```
 .
 ├── README.md
-├── DEV.md (this guide)
-├── Fundamental-Vue.code-workspace
 ├── package.json
 ├── node_modules/
 ├── …
-├── ui/
-│   ├── node_modules/
-│   ├── src/
-│   ├── …
-│   └── package.json
-├── docs/
-│   ├── node_modules/
-│   ├── src/
-│   ├── …
-│   └── package.json
-├── server/
-│   ├── node_modules/
-│   ├── index.js
-│   └── package.json
+├── src/
+│   ├── docs/         (Documentation App)
+│   ├── components/   (Vue Components)
+│   └── tools/        (Build Tools)
 └── …
 ```
 
-You will notice the three sub-projects:
-
-- `ui`: _Fundamental Vue_ component library
-- `docs`: _Fundamental Vue_ documentation app
-- `server`: Development server
-
-You can _cd_ into every project and use it independently. Alternatively you can _stay_ in the root directory and manage everything from there.
-
 ## Editing the Source Code
 
-You can edit the source code using (almost) any editor. However, we highly recommend using [Visual Studio Code](https://visualstudio.microsoft.com/). If you are using [Visual Studio Code](https://visualstudio.microsoft.com/) you can simply use it top open the workspace file `Fundamental-Vue.code-workspace`.
+You can edit the source code using (almost) any editor. However, we highly recommend using [Visual Studio Code](https://visualstudio.microsoft.com/).
 
 ## Serving the Documentation & Components
 
@@ -85,21 +48,11 @@ Let's assume you made a change to the source code. The next thing you probably w
 $ yarn serve
 ```
 
-This simply command is doing a lot of things in the background. If you want the know the details you may look at the corresponding `script` in the `package.json` file. On a high level `yarn serve` is doing three things:
-
-1. It continously builds the `ui`-project (in development mode)
-2. It continously serves the _documentation_-app.
-3. It starts the development server.
-
-As a side effect, the linter will also run in the background and log any issue to the console.
-
-While `yarn serve` is executing you can browse the documentation by going to [http://localhost:8080](http://localhost:8080).
-
 ## Executing tests
 
-There are two `Yarn`-scripts related to testing.
+There are two `yarn`-scripts related to testing.
 
-**Execute all tests:**
+**Execute all unit tests:**
 
 ```shell
 $ yarn test
@@ -109,6 +62,12 @@ $ yarn test
 
 ```shell
 $ yarn test:watch
+```
+
+**E2E-Tests:**
+
+```shell
+$ yarn test:e2e
 ```
 
 **Debugging Tests:**
